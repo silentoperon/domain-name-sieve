@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+
+# Measurement output. Written by the scripts, merged on every run, and not
+# part of the tool.
+results/
